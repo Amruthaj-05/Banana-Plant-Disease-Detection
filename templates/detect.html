@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Detect Disease</title>
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#86b451;
+}
+.container{
+    width:450px;
+    margin:100px auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,0.15);
+    text-align:center;
+}
+h2{
+    color:#3119b9;
+}
+h1{
+    color:#2c8833;
+    font-size:32px;
+    margin-top:0;
+}
+input{
+    margin:20px 0;
+}
+button{
+    padding:12px 25px;
+    font-size:18px;
+    border:none;
+    border-radius:8px;
+    background:#43a047;
+    color:white;
+    cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>Banana Leaf Disease Detection</h1>
+<h2>Upload Banana Leaf Image</h2>
+
+<form action="/predict" method="post" enctype="multipart/form-data">
+<input type="file" name="image" required><br>
+<button type="submit">Detect</button>
+</form>
+
+</div>
+
+</body>
+</html>
